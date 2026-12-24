@@ -1,0 +1,20 @@
+collecting pairs ...
+frames (19614, 224, 224, 3) pos (19614, 2) trajectories 220
+encoder loaded, params: 5501376
+  encoded 64/19614
+  encoded 1344/19614
+  encoded 2624/19614
+  encoded 3904/19614
+  encoded 5184/19614
+  encoded 6464/19614
+  encoded 7744/19614
+  encoded 9024/19614
+  encoded 10304/19614
+  encoded 11584/19614
+  encoded 12864/19614
+  encoded 14144/19614
+  encoded 15424/19614
+  encoded 16704/19614
+  encoded 17984/19614
+  encoded 19264/19614
+DONE {"n_frames": 19614, "n_trajectories": 220, "feature_dim": 192, "encoder_params": 5501376, "pos_x_range": [17.602554321289062, 203.0], "pos_y_range": [21.0, 203.14385986328125], "preprocessing": "ToDtype(float32,scale=True)+ImageNet normalize+224 (same as B eval)"}

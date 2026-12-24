@@ -1,0 +1,24 @@
+{
+  "timestamp": "2026-12-23T11:49:59",
+  "seed": 42,
+  "probe": "MLP 192-256-256-2 ReLU",
+  "optimizer": "Adam lr1e-3 wd1e-4",
+  "epochs": 120,
+  "best_val_mse_std": 0.00010507230035727844,
+  "n_train": 12282,
+  "n_val": 3436,
+  "n_test": 3896,
+  "split_rule": "same trajectory split as linear probe (seed42, 176/44)",
+  "mlp_probe": {
+    "pearson_r_x": 0.9999135732650757,
+    "pearson_r_y": 0.9999356269836426,
+    "pearson_r_all": 0.9999250769615173,
+    "mse_pixel": 0.3966578543186188,
+    "mse_norm224": 7.905329766799696e-06,
+    "mse_standardized": 0.00011307257227599621
+  },
+  "paper_table3_lewm_mlp": {
+    "mse": 0.0,
+    "pearson_r": 1.0
+  }
+}

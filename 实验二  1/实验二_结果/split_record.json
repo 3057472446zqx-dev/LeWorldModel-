@@ -1,0 +1,2202 @@
+[
+  {
+    "unit": "小样本差异核查_完整原始证据|lewm|task1",
+    "source": "小样本差异核查_完整原始证据",
+    "policy": "lewm",
+    "task_id": 1,
+    "episode_idx": 701,
+    "n_frames": 151,
+    "traj_id": 0,
+    "split": "train"
+  },
+  {
+    "unit": "小样本差异核查_完整原始证据|lewm|task5",
+    "source": "小样本差异核查_完整原始证据",
+    "policy": "lewm",
+    "task_id": 5,
+    "episode_idx": 976,
+    "n_frames": 151,
+    "traj_id": 1,
+    "split": "train"
+  },
+  {
+    "unit": "小样本差异核查_完整原始证据|lewm|task12",
+    "source": "小样本差异核查_完整原始证据",
+    "policy": "lewm",
+    "task_id": 12,
+    "episode_idx": 3564,
+    "n_frames": 151,
+    "traj_id": 2,
+    "split": "train"
+  },
+  {
+    "unit": "小样本差异核查_完整原始证据|lewm|task13",
+    "source": "小样本差异核查_完整原始证据",
+    "policy": "lewm",
+    "task_id": 13,
+    "episode_idx": 3716,
+    "n_frames": 151,
+    "traj_id": 3,
+    "split": "train"
+  },
+  {
+    "unit": "小样本差异核查_完整原始证据|lewm|task28",
+    "source": "小样本差异核查_完整原始证据",
+    "policy": "lewm",
+    "task_id": 28,
+    "episode_idx": 6481,
+    "n_frames": 151,
+    "traj_id": 4,
+    "split": "train"
+  },
+  {
+    "unit": "小样本差异核查_完整原始证据|lewm|task29",
+    "source": "小样本差异核查_完整原始证据",
+    "policy": "lewm",
+    "task_id": 29,
+    "episode_idx": 6770,
+    "n_frames": 151,
+    "traj_id": 5,
+    "split": "train"
+  },
+  {
+    "unit": "小样本差异核查_完整原始证据|lewm|task33",
+    "source": "小样本差异核查_完整原始证据",
+    "policy": "lewm",
+    "task_id": 33,
+    "episode_idx": 7323,
+    "n_frames": 151,
+    "traj_id": 6,
+    "split": "train"
+  },
+  {
+    "unit": "小样本差异核查_完整原始证据|lewm|task40",
+    "source": "小样本差异核查_完整原始证据",
+    "policy": "lewm",
+    "task_id": 40,
+    "episode_idx": 8203,
+    "n_frames": 151,
+    "traj_id": 7,
+    "split": "test"
+  },
+  {
+    "unit": "小样本差异核查_完整原始证据|lewm|task41",
+    "source": "小样本差异核查_完整原始证据",
+    "policy": "lewm",
+    "task_id": 41,
+    "episode_idx": 8264,
+    "n_frames": 151,
+    "traj_id": 8,
+    "split": "train"
+  },
+  {
+    "unit": "小样本差异核查_完整原始证据|lewm|task42",
+    "source": "小样本差异核查_完整原始证据",
+    "policy": "lewm",
+    "task_id": 42,
+    "episode_idx": 8357,
+    "n_frames": 151,
+    "traj_id": 9,
+    "split": "test"
+  },
+  {
+    "unit": "小样本差异核查_完整原始证据|lewm|task1",
+    "source": "小样本差异核查_完整原始证据",
+    "policy": "lewm",
+    "task_id": 1,
+    "episode_idx": 687,
+    "n_frames": 51,
+    "traj_id": 10,
+    "split": "train"
+  },
+  {
+    "unit": "小样本差异核查_完整原始证据|lewm|task5",
+    "source": "小样本差异核查_完整原始证据",
+    "policy": "lewm",
+    "task_id": 5,
+    "episode_idx": 953,
+    "n_frames": 25,
+    "traj_id": 11,
+    "split": "train"
+  },
+  {
+    "unit": "小样本差异核查_完整原始证据|lewm|task12",
+    "source": "小样本差异核查_完整原始证据",
+    "policy": "lewm",
+    "task_id": 12,
+    "episode_idx": 3558,
+    "n_frames": 6,
+    "traj_id": 12,
+    "split": "train"
+  },
+  {
+    "unit": "小样本差异核查_完整原始证据|lewm|task13",
+    "source": "小样本差异核查_完整原始证据",
+    "policy": "lewm",
+    "task_id": 13,
+    "episode_idx": 3719,
+    "n_frames": 21,
+    "traj_id": 13,
+    "split": "train"
+  },
+  {
+    "unit": "小样本差异核查_完整原始证据|lewm|task28",
+    "source": "小样本差异核查_完整原始证据",
+    "policy": "lewm",
+    "task_id": 28,
+    "episode_idx": 6552,
+    "n_frames": 23,
+    "traj_id": 14,
+    "split": "train"
+  },
+  {
+    "unit": "小样本差异核查_完整原始证据|lewm|task29",
+    "source": "小样本差异核查_完整原始证据",
+    "policy": "lewm",
+    "task_id": 29,
+    "episode_idx": 6791,
+    "n_frames": 25,
+    "traj_id": 15,
+    "split": "train"
+  },
+  {
+    "unit": "小样本差异核查_完整原始证据|lewm|task33",
+    "source": "小样本差异核查_完整原始证据",
+    "policy": "lewm",
+    "task_id": 33,
+    "episode_idx": 7370,
+    "n_frames": 25,
+    "traj_id": 16,
+    "split": "train"
+  },
+  {
+    "unit": "小样本差异核查_完整原始证据|lewm|task40",
+    "source": "小样本差异核查_完整原始证据",
+    "policy": "lewm",
+    "task_id": 40,
+    "episode_idx": 8241,
+    "n_frames": 15,
+    "traj_id": 17,
+    "split": "train"
+  },
+  {
+    "unit": "小样本差异核查_完整原始证据|lewm|task41",
+    "source": "小样本差异核查_完整原始证据",
+    "policy": "lewm",
+    "task_id": 41,
+    "episode_idx": 8289,
+    "n_frames": 23,
+    "traj_id": 18,
+    "split": "train"
+  },
+  {
+    "unit": "小样本差异核查_完整原始证据|lewm|task42",
+    "source": "小样本差异核查_完整原始证据",
+    "policy": "lewm",
+    "task_id": 42,
+    "episode_idx": 8411,
+    "n_frames": 2,
+    "traj_id": 19,
+    "split": "train"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|lewm|task0",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 0,
+    "episode_idx": 644,
+    "n_frames": 15,
+    "traj_id": 20,
+    "split": "test"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|lewm|task1",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 1,
+    "episode_idx": 687,
+    "n_frames": 51,
+    "traj_id": 21,
+    "split": "train"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|lewm|task2",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 2,
+    "episode_idx": 872,
+    "n_frames": 2,
+    "traj_id": 22,
+    "split": "train"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|lewm|task3",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 3,
+    "episode_idx": 905,
+    "n_frames": 51,
+    "traj_id": 23,
+    "split": "train"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|lewm|task4",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 4,
+    "episode_idx": 933,
+    "n_frames": 11,
+    "traj_id": 24,
+    "split": "test"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|lewm|task5",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 5,
+    "episode_idx": 953,
+    "n_frames": 26,
+    "traj_id": 25,
+    "split": "test"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|lewm|task6",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 6,
+    "episode_idx": 1287,
+    "n_frames": 18,
+    "traj_id": 26,
+    "split": "test"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|lewm|task7",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 7,
+    "episode_idx": 1661,
+    "n_frames": 51,
+    "traj_id": 27,
+    "split": "train"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|lewm|task8",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 8,
+    "episode_idx": 1832,
+    "n_frames": 47,
+    "traj_id": 28,
+    "split": "train"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|lewm|task9",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 9,
+    "episode_idx": 2019,
+    "n_frames": 8,
+    "traj_id": 29,
+    "split": "train"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|lewm|task10",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 10,
+    "episode_idx": 2280,
+    "n_frames": 15,
+    "traj_id": 30,
+    "split": "train"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|lewm|task11",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 11,
+    "episode_idx": 2773,
+    "n_frames": 22,
+    "traj_id": 31,
+    "split": "train"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|lewm|task12",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 12,
+    "episode_idx": 3558,
+    "n_frames": 9,
+    "traj_id": 32,
+    "split": "train"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|lewm|task13",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 13,
+    "episode_idx": 3719,
+    "n_frames": 23,
+    "traj_id": 33,
+    "split": "train"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|lewm|task14",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 14,
+    "episode_idx": 4032,
+    "n_frames": 51,
+    "traj_id": 34,
+    "split": "train"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|lewm|task15",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 15,
+    "episode_idx": 4339,
+    "n_frames": 24,
+    "traj_id": 35,
+    "split": "train"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|lewm|task16",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 16,
+    "episode_idx": 4398,
+    "n_frames": 15,
+    "traj_id": 36,
+    "split": "train"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|lewm|task17",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 17,
+    "episode_idx": 4445,
+    "n_frames": 51,
+    "traj_id": 37,
+    "split": "test"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|lewm|task18",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 18,
+    "episode_idx": 4467,
+    "n_frames": 13,
+    "traj_id": 38,
+    "split": "test"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|lewm|task19",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 19,
+    "episode_idx": 4515,
+    "n_frames": 12,
+    "traj_id": 39,
+    "split": "train"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|lewm|task20",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 20,
+    "episode_idx": 4516,
+    "n_frames": 22,
+    "traj_id": 40,
+    "split": "train"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|lewm|task21",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 21,
+    "episode_idx": 5014,
+    "n_frames": 4,
+    "traj_id": 41,
+    "split": "train"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|lewm|task22",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 22,
+    "episode_idx": 5141,
+    "n_frames": 21,
+    "traj_id": 42,
+    "split": "train"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|lewm|task23",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 23,
+    "episode_idx": 5272,
+    "n_frames": 10,
+    "traj_id": 43,
+    "split": "train"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|lewm|task24",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 24,
+    "episode_idx": 5459,
+    "n_frames": 23,
+    "traj_id": 44,
+    "split": "train"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|lewm|task25",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 25,
+    "episode_idx": 5552,
+    "n_frames": 2,
+    "traj_id": 45,
+    "split": "train"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|lewm|task26",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 26,
+    "episode_idx": 6320,
+    "n_frames": 3,
+    "traj_id": 46,
+    "split": "test"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|lewm|task27",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 27,
+    "episode_idx": 6446,
+    "n_frames": 23,
+    "traj_id": 47,
+    "split": "train"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|lewm|task28",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 28,
+    "episode_idx": 6552,
+    "n_frames": 19,
+    "traj_id": 48,
+    "split": "train"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|lewm|task29",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 29,
+    "episode_idx": 6791,
+    "n_frames": 21,
+    "traj_id": 49,
+    "split": "train"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|lewm|task30",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 30,
+    "episode_idx": 6988,
+    "n_frames": 20,
+    "traj_id": 50,
+    "split": "test"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|lewm|task31",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 31,
+    "episode_idx": 7021,
+    "n_frames": 51,
+    "traj_id": 51,
+    "split": "train"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|lewm|task32",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 32,
+    "episode_idx": 7189,
+    "n_frames": 4,
+    "traj_id": 52,
+    "split": "train"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|lewm|task33",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 33,
+    "episode_idx": 7370,
+    "n_frames": 12,
+    "traj_id": 53,
+    "split": "train"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|lewm|task34",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 34,
+    "episode_idx": 7597,
+    "n_frames": 4,
+    "traj_id": 54,
+    "split": "test"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|lewm|task35",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 35,
+    "episode_idx": 7627,
+    "n_frames": 25,
+    "traj_id": 55,
+    "split": "train"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|lewm|task36",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 36,
+    "episode_idx": 7751,
+    "n_frames": 13,
+    "traj_id": 56,
+    "split": "train"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|lewm|task37",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 37,
+    "episode_idx": 7797,
+    "n_frames": 21,
+    "traj_id": 57,
+    "split": "train"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|lewm|task38",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 38,
+    "episode_idx": 7826,
+    "n_frames": 51,
+    "traj_id": 58,
+    "split": "train"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|lewm|task39",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 39,
+    "episode_idx": 7873,
+    "n_frames": 51,
+    "traj_id": 59,
+    "split": "train"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|lewm|task40",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 40,
+    "episode_idx": 8241,
+    "n_frames": 9,
+    "traj_id": 60,
+    "split": "train"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|lewm|task41",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 41,
+    "episode_idx": 8289,
+    "n_frames": 25,
+    "traj_id": 61,
+    "split": "train"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|lewm|task42",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 42,
+    "episode_idx": 8411,
+    "n_frames": 2,
+    "traj_id": 62,
+    "split": "train"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|lewm|task43",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 43,
+    "episode_idx": 8598,
+    "n_frames": 21,
+    "traj_id": 63,
+    "split": "train"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|lewm|task44",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 44,
+    "episode_idx": 8601,
+    "n_frames": 26,
+    "traj_id": 64,
+    "split": "train"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|lewm|task45",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 45,
+    "episode_idx": 8895,
+    "n_frames": 24,
+    "traj_id": 65,
+    "split": "train"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|lewm|task46",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 46,
+    "episode_idx": 8949,
+    "n_frames": 5,
+    "traj_id": 66,
+    "split": "train"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|lewm|task47",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 47,
+    "episode_idx": 9277,
+    "n_frames": 19,
+    "traj_id": 67,
+    "split": "test"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|lewm|task48",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 48,
+    "episode_idx": 9711,
+    "n_frames": 21,
+    "traj_id": 68,
+    "split": "train"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|lewm|task49",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 49,
+    "episode_idx": 9757,
+    "n_frames": 39,
+    "traj_id": 69,
+    "split": "train"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|random|task0",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "random",
+    "task_id": 0,
+    "episode_idx": 644,
+    "n_frames": 51,
+    "traj_id": 70,
+    "split": "test"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|random|task1",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "random",
+    "task_id": 1,
+    "episode_idx": 687,
+    "n_frames": 51,
+    "traj_id": 71,
+    "split": "train"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|random|task2",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "random",
+    "task_id": 2,
+    "episode_idx": 872,
+    "n_frames": 2,
+    "traj_id": 72,
+    "split": "train"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|random|task3",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "random",
+    "task_id": 3,
+    "episode_idx": 905,
+    "n_frames": 51,
+    "traj_id": 73,
+    "split": "train"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|random|task4",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "random",
+    "task_id": 4,
+    "episode_idx": 933,
+    "n_frames": 2,
+    "traj_id": 74,
+    "split": "train"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|random|task5",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "random",
+    "task_id": 5,
+    "episode_idx": 953,
+    "n_frames": 51,
+    "traj_id": 75,
+    "split": "test"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|random|task6",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "random",
+    "task_id": 6,
+    "episode_idx": 1287,
+    "n_frames": 51,
+    "traj_id": 76,
+    "split": "train"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|random|task7",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "random",
+    "task_id": 7,
+    "episode_idx": 1661,
+    "n_frames": 51,
+    "traj_id": 77,
+    "split": "train"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|random|task8",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "random",
+    "task_id": 8,
+    "episode_idx": 1832,
+    "n_frames": 51,
+    "traj_id": 78,
+    "split": "train"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|random|task9",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "random",
+    "task_id": 9,
+    "episode_idx": 2019,
+    "n_frames": 21,
+    "traj_id": 79,
+    "split": "test"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|random|task10",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "random",
+    "task_id": 10,
+    "episode_idx": 2280,
+    "n_frames": 51,
+    "traj_id": 80,
+    "split": "test"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|random|task11",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "random",
+    "task_id": 11,
+    "episode_idx": 2773,
+    "n_frames": 51,
+    "traj_id": 81,
+    "split": "train"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|random|task12",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "random",
+    "task_id": 12,
+    "episode_idx": 3558,
+    "n_frames": 17,
+    "traj_id": 82,
+    "split": "train"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|random|task13",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "random",
+    "task_id": 13,
+    "episode_idx": 3719,
+    "n_frames": 51,
+    "traj_id": 83,
+    "split": "train"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|random|task14",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "random",
+    "task_id": 14,
+    "episode_idx": 4032,
+    "n_frames": 51,
+    "traj_id": 84,
+    "split": "test"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|random|task15",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "random",
+    "task_id": 15,
+    "episode_idx": 4339,
+    "n_frames": 51,
+    "traj_id": 85,
+    "split": "train"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|random|task16",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "random",
+    "task_id": 16,
+    "episode_idx": 4398,
+    "n_frames": 51,
+    "traj_id": 86,
+    "split": "test"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|random|task17",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "random",
+    "task_id": 17,
+    "episode_idx": 4445,
+    "n_frames": 51,
+    "traj_id": 87,
+    "split": "train"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|random|task18",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "random",
+    "task_id": 18,
+    "episode_idx": 4467,
+    "n_frames": 51,
+    "traj_id": 88,
+    "split": "train"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|random|task19",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "random",
+    "task_id": 19,
+    "episode_idx": 4515,
+    "n_frames": 51,
+    "traj_id": 89,
+    "split": "train"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|random|task20",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "random",
+    "task_id": 20,
+    "episode_idx": 4516,
+    "n_frames": 51,
+    "traj_id": 90,
+    "split": "train"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|random|task21",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "random",
+    "task_id": 21,
+    "episode_idx": 5014,
+    "n_frames": 51,
+    "traj_id": 91,
+    "split": "test"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|random|task22",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "random",
+    "task_id": 22,
+    "episode_idx": 5141,
+    "n_frames": 51,
+    "traj_id": 92,
+    "split": "train"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|random|task23",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "random",
+    "task_id": 23,
+    "episode_idx": 5272,
+    "n_frames": 38,
+    "traj_id": 93,
+    "split": "train"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|random|task24",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "random",
+    "task_id": 24,
+    "episode_idx": 5459,
+    "n_frames": 51,
+    "traj_id": 94,
+    "split": "train"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|random|task25",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "random",
+    "task_id": 25,
+    "episode_idx": 5552,
+    "n_frames": 2,
+    "traj_id": 95,
+    "split": "test"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|random|task26",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "random",
+    "task_id": 26,
+    "episode_idx": 6320,
+    "n_frames": 4,
+    "traj_id": 96,
+    "split": "train"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|random|task27",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "random",
+    "task_id": 27,
+    "episode_idx": 6446,
+    "n_frames": 51,
+    "traj_id": 97,
+    "split": "train"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|random|task28",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "random",
+    "task_id": 28,
+    "episode_idx": 6552,
+    "n_frames": 51,
+    "traj_id": 98,
+    "split": "test"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|random|task29",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "random",
+    "task_id": 29,
+    "episode_idx": 6791,
+    "n_frames": 51,
+    "traj_id": 99,
+    "split": "train"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|random|task30",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "random",
+    "task_id": 30,
+    "episode_idx": 6988,
+    "n_frames": 51,
+    "traj_id": 100,
+    "split": "train"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|random|task31",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "random",
+    "task_id": 31,
+    "episode_idx": 7021,
+    "n_frames": 51,
+    "traj_id": 101,
+    "split": "train"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|random|task32",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "random",
+    "task_id": 32,
+    "episode_idx": 7189,
+    "n_frames": 3,
+    "traj_id": 102,
+    "split": "train"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|random|task33",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "random",
+    "task_id": 33,
+    "episode_idx": 7370,
+    "n_frames": 51,
+    "traj_id": 103,
+    "split": "train"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|random|task34",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "random",
+    "task_id": 34,
+    "episode_idx": 7597,
+    "n_frames": 51,
+    "traj_id": 104,
+    "split": "test"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|random|task35",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "random",
+    "task_id": 35,
+    "episode_idx": 7627,
+    "n_frames": 51,
+    "traj_id": 105,
+    "split": "train"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|random|task36",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "random",
+    "task_id": 36,
+    "episode_idx": 7751,
+    "n_frames": 51,
+    "traj_id": 106,
+    "split": "train"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|random|task37",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "random",
+    "task_id": 37,
+    "episode_idx": 7797,
+    "n_frames": 4,
+    "traj_id": 107,
+    "split": "train"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|random|task38",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "random",
+    "task_id": 38,
+    "episode_idx": 7826,
+    "n_frames": 51,
+    "traj_id": 108,
+    "split": "train"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|random|task39",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "random",
+    "task_id": 39,
+    "episode_idx": 7873,
+    "n_frames": 51,
+    "traj_id": 109,
+    "split": "train"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|random|task40",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "random",
+    "task_id": 40,
+    "episode_idx": 8241,
+    "n_frames": 51,
+    "traj_id": 110,
+    "split": "train"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|random|task41",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "random",
+    "task_id": 41,
+    "episode_idx": 8289,
+    "n_frames": 51,
+    "traj_id": 111,
+    "split": "train"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|random|task42",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "random",
+    "task_id": 42,
+    "episode_idx": 8411,
+    "n_frames": 2,
+    "traj_id": 112,
+    "split": "train"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|random|task43",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "random",
+    "task_id": 43,
+    "episode_idx": 8598,
+    "n_frames": 51,
+    "traj_id": 113,
+    "split": "train"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|random|task44",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "random",
+    "task_id": 44,
+    "episode_idx": 8601,
+    "n_frames": 51,
+    "traj_id": 114,
+    "split": "train"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|random|task45",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "random",
+    "task_id": 45,
+    "episode_idx": 8895,
+    "n_frames": 51,
+    "traj_id": 115,
+    "split": "test"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|random|task46",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "random",
+    "task_id": 46,
+    "episode_idx": 8949,
+    "n_frames": 9,
+    "traj_id": 116,
+    "split": "train"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|random|task47",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "random",
+    "task_id": 47,
+    "episode_idx": 9277,
+    "n_frames": 51,
+    "traj_id": 117,
+    "split": "train"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|random|task48",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "random",
+    "task_id": 48,
+    "episode_idx": 9711,
+    "n_frames": 51,
+    "traj_id": 118,
+    "split": "test"
+  },
+  {
+    "unit": "第一轮_官方仓库默认参数_完整原始证据|random|task49",
+    "source": "第一轮_官方仓库默认参数_完整原始证据",
+    "policy": "random",
+    "task_id": 49,
+    "episode_idx": 9757,
+    "n_frames": 51,
+    "traj_id": 119,
+    "split": "train"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|lewm|task0",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 0,
+    "episode_idx": 665,
+    "n_frames": 151,
+    "traj_id": 120,
+    "split": "train"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|lewm|task1",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 1,
+    "episode_idx": 701,
+    "n_frames": 151,
+    "traj_id": 121,
+    "split": "train"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|lewm|task2",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 2,
+    "episode_idx": 896,
+    "n_frames": 151,
+    "traj_id": 122,
+    "split": "train"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|lewm|task3",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 3,
+    "episode_idx": 925,
+    "n_frames": 151,
+    "traj_id": 123,
+    "split": "train"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|lewm|task4",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 4,
+    "episode_idx": 961,
+    "n_frames": 151,
+    "traj_id": 124,
+    "split": "train"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|lewm|task5",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 5,
+    "episode_idx": 976,
+    "n_frames": 151,
+    "traj_id": 125,
+    "split": "train"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|lewm|task6",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 6,
+    "episode_idx": 1304,
+    "n_frames": 151,
+    "traj_id": 126,
+    "split": "train"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|lewm|task7",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 7,
+    "episode_idx": 1673,
+    "n_frames": 138,
+    "traj_id": 127,
+    "split": "test"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|lewm|task8",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 8,
+    "episode_idx": 1829,
+    "n_frames": 151,
+    "traj_id": 128,
+    "split": "train"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|lewm|task9",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 9,
+    "episode_idx": 2002,
+    "n_frames": 151,
+    "traj_id": 129,
+    "split": "train"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|lewm|task10",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 10,
+    "episode_idx": 2275,
+    "n_frames": 25,
+    "traj_id": 130,
+    "split": "test"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|lewm|task11",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 11,
+    "episode_idx": 2744,
+    "n_frames": 151,
+    "traj_id": 131,
+    "split": "test"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|lewm|task12",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 12,
+    "episode_idx": 3564,
+    "n_frames": 151,
+    "traj_id": 132,
+    "split": "train"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|lewm|task13",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 13,
+    "episode_idx": 3716,
+    "n_frames": 151,
+    "traj_id": 133,
+    "split": "train"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|lewm|task14",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 14,
+    "episode_idx": 4022,
+    "n_frames": 151,
+    "traj_id": 134,
+    "split": "train"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|lewm|task15",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 15,
+    "episode_idx": 4327,
+    "n_frames": 151,
+    "traj_id": 135,
+    "split": "train"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|lewm|task16",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 16,
+    "episode_idx": 4388,
+    "n_frames": 151,
+    "traj_id": 136,
+    "split": "train"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|lewm|task17",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 17,
+    "episode_idx": 4450,
+    "n_frames": 151,
+    "traj_id": 137,
+    "split": "train"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|lewm|task18",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 18,
+    "episode_idx": 4482,
+    "n_frames": 151,
+    "traj_id": 138,
+    "split": "train"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|lewm|task19",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 19,
+    "episode_idx": 4510,
+    "n_frames": 57,
+    "traj_id": 139,
+    "split": "train"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|lewm|task20",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 20,
+    "episode_idx": 4519,
+    "n_frames": 151,
+    "traj_id": 140,
+    "split": "train"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|lewm|task21",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 21,
+    "episode_idx": 4999,
+    "n_frames": 151,
+    "traj_id": 141,
+    "split": "train"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|lewm|task22",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 22,
+    "episode_idx": 5112,
+    "n_frames": 151,
+    "traj_id": 142,
+    "split": "train"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|lewm|task23",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 23,
+    "episode_idx": 5237,
+    "n_frames": 151,
+    "traj_id": 143,
+    "split": "train"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|lewm|task24",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 24,
+    "episode_idx": 5436,
+    "n_frames": 151,
+    "traj_id": 144,
+    "split": "train"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|lewm|task25",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 25,
+    "episode_idx": 5542,
+    "n_frames": 151,
+    "traj_id": 145,
+    "split": "train"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|lewm|task26",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 26,
+    "episode_idx": 6290,
+    "n_frames": 151,
+    "traj_id": 146,
+    "split": "train"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|lewm|task27",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 27,
+    "episode_idx": 6399,
+    "n_frames": 151,
+    "traj_id": 147,
+    "split": "test"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|lewm|task28",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 28,
+    "episode_idx": 6481,
+    "n_frames": 151,
+    "traj_id": 148,
+    "split": "train"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|lewm|task29",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 29,
+    "episode_idx": 6770,
+    "n_frames": 151,
+    "traj_id": 149,
+    "split": "train"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|lewm|task30",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 30,
+    "episode_idx": 6922,
+    "n_frames": 151,
+    "traj_id": 150,
+    "split": "train"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|lewm|task31",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 31,
+    "episode_idx": 6998,
+    "n_frames": 151,
+    "traj_id": 151,
+    "split": "train"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|lewm|task32",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 32,
+    "episode_idx": 7144,
+    "n_frames": 151,
+    "traj_id": 152,
+    "split": "test"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|lewm|task33",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 33,
+    "episode_idx": 7323,
+    "n_frames": 151,
+    "traj_id": 153,
+    "split": "train"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|lewm|task34",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 34,
+    "episode_idx": 7581,
+    "n_frames": 25,
+    "traj_id": 154,
+    "split": "train"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|lewm|task35",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 35,
+    "episode_idx": 7586,
+    "n_frames": 151,
+    "traj_id": 155,
+    "split": "train"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|lewm|task36",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 36,
+    "episode_idx": 7681,
+    "n_frames": 151,
+    "traj_id": 156,
+    "split": "train"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|lewm|task37",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 37,
+    "episode_idx": 7785,
+    "n_frames": 99,
+    "traj_id": 157,
+    "split": "train"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|lewm|task38",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 38,
+    "episode_idx": 7787,
+    "n_frames": 151,
+    "traj_id": 158,
+    "split": "train"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|lewm|task39",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 39,
+    "episode_idx": 7817,
+    "n_frames": 151,
+    "traj_id": 159,
+    "split": "train"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|lewm|task40",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 40,
+    "episode_idx": 8203,
+    "n_frames": 151,
+    "traj_id": 160,
+    "split": "train"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|lewm|task41",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 41,
+    "episode_idx": 8264,
+    "n_frames": 151,
+    "traj_id": 161,
+    "split": "test"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|lewm|task42",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 42,
+    "episode_idx": 8357,
+    "n_frames": 151,
+    "traj_id": 162,
+    "split": "test"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|lewm|task43",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 43,
+    "episode_idx": 8523,
+    "n_frames": 151,
+    "traj_id": 163,
+    "split": "train"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|lewm|task44",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 44,
+    "episode_idx": 8572,
+    "n_frames": 151,
+    "traj_id": 164,
+    "split": "train"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|lewm|task45",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 45,
+    "episode_idx": 8871,
+    "n_frames": 151,
+    "traj_id": 165,
+    "split": "test"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|lewm|task46",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 46,
+    "episode_idx": 8945,
+    "n_frames": 151,
+    "traj_id": 166,
+    "split": "test"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|lewm|task47",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 47,
+    "episode_idx": 9239,
+    "n_frames": 151,
+    "traj_id": 167,
+    "split": "test"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|lewm|task48",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 48,
+    "episode_idx": 9695,
+    "n_frames": 151,
+    "traj_id": 168,
+    "split": "train"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|lewm|task49",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "lewm",
+    "task_id": 49,
+    "episode_idx": 9701,
+    "n_frames": 151,
+    "traj_id": 169,
+    "split": "train"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|random|task0",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "random",
+    "task_id": 0,
+    "episode_idx": 665,
+    "n_frames": 151,
+    "traj_id": 170,
+    "split": "test"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|random|task1",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "random",
+    "task_id": 1,
+    "episode_idx": 701,
+    "n_frames": 151,
+    "traj_id": 171,
+    "split": "test"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|random|task2",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "random",
+    "task_id": 2,
+    "episode_idx": 896,
+    "n_frames": 151,
+    "traj_id": 172,
+    "split": "train"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|random|task3",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "random",
+    "task_id": 3,
+    "episode_idx": 925,
+    "n_frames": 151,
+    "traj_id": 173,
+    "split": "train"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|random|task4",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "random",
+    "task_id": 4,
+    "episode_idx": 961,
+    "n_frames": 151,
+    "traj_id": 174,
+    "split": "train"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|random|task5",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "random",
+    "task_id": 5,
+    "episode_idx": 976,
+    "n_frames": 151,
+    "traj_id": 175,
+    "split": "train"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|random|task6",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "random",
+    "task_id": 6,
+    "episode_idx": 1304,
+    "n_frames": 151,
+    "traj_id": 176,
+    "split": "train"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|random|task7",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "random",
+    "task_id": 7,
+    "episode_idx": 1673,
+    "n_frames": 151,
+    "traj_id": 177,
+    "split": "train"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|random|task8",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "random",
+    "task_id": 8,
+    "episode_idx": 1829,
+    "n_frames": 151,
+    "traj_id": 178,
+    "split": "train"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|random|task9",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "random",
+    "task_id": 9,
+    "episode_idx": 2002,
+    "n_frames": 151,
+    "traj_id": 179,
+    "split": "test"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|random|task10",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "random",
+    "task_id": 10,
+    "episode_idx": 2275,
+    "n_frames": 151,
+    "traj_id": 180,
+    "split": "test"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|random|task11",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "random",
+    "task_id": 11,
+    "episode_idx": 2744,
+    "n_frames": 151,
+    "traj_id": 181,
+    "split": "train"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|random|task12",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "random",
+    "task_id": 12,
+    "episode_idx": 3564,
+    "n_frames": 151,
+    "traj_id": 182,
+    "split": "train"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|random|task13",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "random",
+    "task_id": 13,
+    "episode_idx": 3716,
+    "n_frames": 151,
+    "traj_id": 183,
+    "split": "train"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|random|task14",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "random",
+    "task_id": 14,
+    "episode_idx": 4022,
+    "n_frames": 151,
+    "traj_id": 184,
+    "split": "train"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|random|task15",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "random",
+    "task_id": 15,
+    "episode_idx": 4327,
+    "n_frames": 151,
+    "traj_id": 185,
+    "split": "train"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|random|task16",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "random",
+    "task_id": 16,
+    "episode_idx": 4388,
+    "n_frames": 151,
+    "traj_id": 186,
+    "split": "train"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|random|task17",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "random",
+    "task_id": 17,
+    "episode_idx": 4450,
+    "n_frames": 151,
+    "traj_id": 187,
+    "split": "train"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|random|task18",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "random",
+    "task_id": 18,
+    "episode_idx": 4482,
+    "n_frames": 151,
+    "traj_id": 188,
+    "split": "train"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|random|task19",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "random",
+    "task_id": 19,
+    "episode_idx": 4510,
+    "n_frames": 151,
+    "traj_id": 189,
+    "split": "train"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|random|task20",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "random",
+    "task_id": 20,
+    "episode_idx": 4519,
+    "n_frames": 151,
+    "traj_id": 190,
+    "split": "train"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|random|task21",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "random",
+    "task_id": 21,
+    "episode_idx": 4999,
+    "n_frames": 151,
+    "traj_id": 191,
+    "split": "train"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|random|task22",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "random",
+    "task_id": 22,
+    "episode_idx": 5112,
+    "n_frames": 151,
+    "traj_id": 192,
+    "split": "train"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|random|task23",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "random",
+    "task_id": 23,
+    "episode_idx": 5237,
+    "n_frames": 151,
+    "traj_id": 193,
+    "split": "train"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|random|task24",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "random",
+    "task_id": 24,
+    "episode_idx": 5436,
+    "n_frames": 151,
+    "traj_id": 194,
+    "split": "train"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|random|task25",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "random",
+    "task_id": 25,
+    "episode_idx": 5542,
+    "n_frames": 151,
+    "traj_id": 195,
+    "split": "train"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|random|task26",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "random",
+    "task_id": 26,
+    "episode_idx": 6290,
+    "n_frames": 151,
+    "traj_id": 196,
+    "split": "train"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|random|task27",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "random",
+    "task_id": 27,
+    "episode_idx": 6399,
+    "n_frames": 151,
+    "traj_id": 197,
+    "split": "test"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|random|task28",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "random",
+    "task_id": 28,
+    "episode_idx": 6481,
+    "n_frames": 151,
+    "traj_id": 198,
+    "split": "train"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|random|task29",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "random",
+    "task_id": 29,
+    "episode_idx": 6770,
+    "n_frames": 151,
+    "traj_id": 199,
+    "split": "train"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|random|task30",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "random",
+    "task_id": 30,
+    "episode_idx": 6922,
+    "n_frames": 151,
+    "traj_id": 200,
+    "split": "train"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|random|task31",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "random",
+    "task_id": 31,
+    "episode_idx": 6998,
+    "n_frames": 151,
+    "traj_id": 201,
+    "split": "train"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|random|task32",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "random",
+    "task_id": 32,
+    "episode_idx": 7144,
+    "n_frames": 151,
+    "traj_id": 202,
+    "split": "train"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|random|task33",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "random",
+    "task_id": 33,
+    "episode_idx": 7323,
+    "n_frames": 151,
+    "traj_id": 203,
+    "split": "train"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|random|task34",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "random",
+    "task_id": 34,
+    "episode_idx": 7581,
+    "n_frames": 151,
+    "traj_id": 204,
+    "split": "train"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|random|task35",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "random",
+    "task_id": 35,
+    "episode_idx": 7586,
+    "n_frames": 151,
+    "traj_id": 205,
+    "split": "train"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|random|task36",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "random",
+    "task_id": 36,
+    "episode_idx": 7681,
+    "n_frames": 151,
+    "traj_id": 206,
+    "split": "train"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|random|task37",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "random",
+    "task_id": 37,
+    "episode_idx": 7785,
+    "n_frames": 151,
+    "traj_id": 207,
+    "split": "test"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|random|task38",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "random",
+    "task_id": 38,
+    "episode_idx": 7787,
+    "n_frames": 151,
+    "traj_id": 208,
+    "split": "test"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|random|task39",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "random",
+    "task_id": 39,
+    "episode_idx": 7817,
+    "n_frames": 151,
+    "traj_id": 209,
+    "split": "train"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|random|task40",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "random",
+    "task_id": 40,
+    "episode_idx": 8203,
+    "n_frames": 151,
+    "traj_id": 210,
+    "split": "train"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|random|task41",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "random",
+    "task_id": 41,
+    "episode_idx": 8264,
+    "n_frames": 151,
+    "traj_id": 211,
+    "split": "train"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|random|task42",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "random",
+    "task_id": 42,
+    "episode_idx": 8357,
+    "n_frames": 151,
+    "traj_id": 212,
+    "split": "train"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|random|task43",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "random",
+    "task_id": 43,
+    "episode_idx": 8523,
+    "n_frames": 151,
+    "traj_id": 213,
+    "split": "train"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|random|task44",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "random",
+    "task_id": 44,
+    "episode_idx": 8572,
+    "n_frames": 151,
+    "traj_id": 214,
+    "split": "train"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|random|task45",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "random",
+    "task_id": 45,
+    "episode_idx": 8871,
+    "n_frames": 151,
+    "traj_id": 215,
+    "split": "test"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|random|task46",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "random",
+    "task_id": 46,
+    "episode_idx": 8945,
+    "n_frames": 151,
+    "traj_id": 216,
+    "split": "test"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|random|task47",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "random",
+    "task_id": 47,
+    "episode_idx": 9239,
+    "n_frames": 151,
+    "traj_id": 217,
+    "split": "test"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|random|task48",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "random",
+    "task_id": 48,
+    "episode_idx": 9695,
+    "n_frames": 151,
+    "traj_id": 218,
+    "split": "train"
+  },
+  {
+    "unit": "第二轮_论文附录评估参数_完整原始证据|random|task49",
+    "source": "第二轮_论文附录评估参数_完整原始证据",
+    "policy": "random",
+    "task_id": 49,
+    "episode_idx": 9701,
+    "n_frames": 151,
+    "traj_id": 219,
+    "split": "train"
+  }
+]
