@@ -1,8 +1,0 @@
-# 实验二：LeWM 潜在表示位置预测探针 —— 复现环境依赖
-# Python 3.13.14（实测环境，见 实验二_结果/environment.json）
-# 说明：编码器用纯 PyTorch 复现的 HF ViT-Tiny，从 weights.pt 加载；
-#       不需要 stable-worldmodel / stable-pretraining / scikit-learn。
-torch==2.15.0
-numpy==2.5.4
-scipy==1.18.1
-matplotlib==3.11.2
