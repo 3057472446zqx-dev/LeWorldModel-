@@ -1,0 +1,28 @@
+{
+  "dataset": "quentinll/lewm-tworooms",
+  "dataset_rows": 920809,
+  "dataset_episodes": 10000,
+  "image_shape": [
+    224,
+    224,
+    3
+  ],
+  "primary_episode_seed": 42,
+  "secondary_frame_seed": 43,
+  "primary_episodes": 1000,
+  "frames_per_episode": 8,
+  "primary_sizes": {
+    "train": 5600,
+    "val": 1200,
+    "test": 1200
+  },
+  "secondary_sizes": {
+    "train": 2880,
+    "val": 320,
+    "test": 800
+  },
+  "unique_frames": 11969,
+  "checkpoint_sha256": "566f223624ea4bfb39dbfe6ae731198dd6ea73b7b8919fed6b1ecafca810f7dd",
+  "file_format": "lossless PNG as stored original uint8 HDF5 frames",
+  "split_order": "trajectory split before sampling frames; independent uniform frame sample split separately"
+}
