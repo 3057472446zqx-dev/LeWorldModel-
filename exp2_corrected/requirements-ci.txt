@@ -1,0 +1,2 @@
+# Lightweight dependencies for tools/smoke_check.py (GitHub Actions)
+numpy==1.26.4

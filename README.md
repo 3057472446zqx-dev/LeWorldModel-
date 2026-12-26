@@ -21,3 +21,14 @@ python build_probe_figures.py --sample LeWM_Probe_OfficialSample.zip --results r
 - [官方仓库](https://github.com/lucas-maes/le-wm)
 - [官方数据](https://huggingface.co/datasets/quentinll/lewm-tworooms)
 - [官方权重](https://huggingface.co/quentinll/lewm-tworooms)
+
+---
+
+## 实验二修正版（组员数据修正版 + 独立审计）
+
+本目录根下的 `run_tworoom_probe.py`、`probe_metrics.json` 等为**官方离线数据抽样版**实验二；`exp2_corrected/` 为另一份**基于实验一规划轨迹缓存的组员数据修正版**（19,614 帧 / 100 个原始 episode），两者采样来源与测试集不同，请分开引用、不要混用数字。
+
+- 主结果：OLS Linear r=0.99716 / RMSE 4.45 px；Ridge λ=0.01 r=0.99716 / 4.45 px；MLP r=0.99959 / 1.75 px（seed=42 单次）；Mean 基线 RMSE 59.75 px。
+- 修正：补齐官方投影头（192→2048→192）、按原始 episode 重划 64/16/20（11,833 / 3,968 / 3,427 帧）、剔除跨集合精确重复特征。
+- 完整说明、复现步骤与审计报告：`exp2_corrected/README.md`、`exp2_corrected/audit/实验二修正版_抽查结论.md`。
+- 结果总览图：`exp2_corrected/figures/图5_修正版结果总览.png`。

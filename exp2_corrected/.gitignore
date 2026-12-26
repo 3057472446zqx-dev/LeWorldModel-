@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Local rerun outputs
+rerun/
+rerun_*/
+figures_regenerated/
+
+# Large local files (not needed in repo)
+weights.pt
+official_le-wm/
+*.part
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

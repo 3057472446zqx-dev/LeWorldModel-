@@ -1,0 +1,10 @@
+# Runtime dependencies for src/run_corrected_probe.py and src/build_figures.py
+# Tested locally (Windows CPU, 4 threads): Python 3.10.9, numpy 1.26.4, torch 2.3.0, matplotlib 3.10.9
+# The original submission ran with Python 3.12.14, numpy 2.5.5, torch 2.5.1+cpu, matplotlib 3.11.2
+# (see results/run.log). MLP results vary slightly with seed/version; see README section 5.
+numpy>=1.26.4,<3
+torch>=2.3.0
+matplotlib>=3.8
+
+# Optional: only needed for --checkpoint + --evidence-dir cache verification
+# transformers>=4.41.0

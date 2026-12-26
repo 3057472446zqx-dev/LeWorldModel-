@@ -1,0 +1,221 @@
+{
+  "hash_checks": {
+    "input_zip_sha256": "0924c394ee9f47af069bfb205e03a27b6ecd42e5b2207f1cdb1183e46feeb46c",
+    "input_zip_matches_verification": true,
+    "projector_sha256": "72947a1fa93423fb0d30864c68caa97850b8c44312497a44a8f812fe9099a894",
+    "projector_matches_verification": true
+  },
+  "input_shapes": {
+    "x": [
+      19614,
+      192
+    ],
+    "x_dtype": "float32",
+    "y": [
+      19614,
+      2
+    ],
+    "traj": 220,
+    "episodes": 100,
+    "x_finite": true,
+    "y_finite": true
+  },
+  "y_range_px": {
+    "min": [
+      17.602554321289062,
+      21.0
+    ],
+    "max": [
+      203.0,
+      203.14385986328125
+    ],
+    "std": [
+      59.05795295317113,
+      59.03833303541514
+    ]
+  },
+  "meta_consistent": true,
+  "prior_metrics_match_original_zip": true,
+  "projected_consistent_with_original": true,
+  "split_record_sorted_and_aligned": true,
+  "resplit": {
+    "frame_counts": {
+      "fit": 11833,
+      "val": 3968,
+      "test": 3427,
+      "excluded": 386
+    },
+    "pre_dedup_counts": {
+      "fit": 11833,
+      "val_all": 4234,
+      "test_all": 3547
+    },
+    "excluded": {
+      "val": 266,
+      "test": 120
+    },
+    "episode_counts": {
+      "fit": 64,
+      "val": 16,
+      "test": 20
+    },
+    "episode_sets_match_audit": {
+      "fit": true,
+      "val": true,
+      "test": true
+    },
+    "split_record_matches_recomputed": true,
+    "split_record_episode_overlap_fit_test": 0,
+    "split_record_raw_key_overlap_fit_test": 0,
+    "split_record_proj_key_overlap_fit_test": 0
+  },
+  "resplit_pairwise": {
+    "fit-val": {
+      "episode_overlap": 0,
+      "raw_key_overlap": 0,
+      "proj_key_overlap": 0
+    },
+    "fit-test": {
+      "episode_overlap": 0,
+      "raw_key_overlap": 0,
+      "proj_key_overlap": 0
+    },
+    "val-test": {
+      "episode_overlap": 0,
+      "raw_key_overlap": 0,
+      "proj_key_overlap": 0
+    }
+  },
+  "audit_json_consistent": true,
+  "original_split_recheck": {
+    "train_frames": 15718,
+    "test_frames": 3896,
+    "test_episode_count": 35,
+    "episode_overlap": 28,
+    "test_rows_with_shared_episode": 2391,
+    "test_rows_exact_duplicate_cls": 191,
+    "matches_audit_declared": true
+  },
+  "test_predictions_rows": 3427,
+  "test_predictions_match_test_split": true,
+  "test_labels_match_original_y": true,
+  "recomputed_from_predictions_csv": {
+    "Mean": {
+      "pearson_r_flat": 0.04886374507475626,
+      "pearson_r_x": 1.622059903146739e-15,
+      "pearson_r_y": 5.332961414035704e-16,
+      "pearson_r_mean": 1.0776780222751547e-15,
+      "mse_pixel": 3570.4325277384723,
+      "rmse_pixel": 59.75309638619971,
+      "mse_standardized_dev": 1.0642281632137796,
+      "mse_standardized_trainfit": 1.0963038570164323,
+      "mean_distance_pixel": 77.26066896515927
+    },
+    "Linear": {
+      "pearson_r_flat": 0.9971647903403155,
+      "pearson_r_x": 0.999132803932712,
+      "pearson_r_y": 0.9941280423505848,
+      "pearson_r_mean": 0.9966304231416484,
+      "mse_pixel": 19.81175583845249,
+      "rmse_pixel": 4.451039860353139,
+      "mse_standardized_dev": 0.005701435289870662,
+      "mse_standardized_trainfit": 0.00594812392189117,
+      "mean_distance_pixel": 5.154292790845204
+    },
+    "Ridge": {
+      "pearson_r_flat": 0.9971646590191543,
+      "pearson_r_x": 0.9991329165630276,
+      "pearson_r_y": 0.9941276621727826,
+      "pearson_r_mean": 0.9966302893679051,
+      "mse_pixel": 19.812848276105743,
+      "rmse_pixel": 4.451162575789132,
+      "mse_standardized_dev": 0.005701734220152098,
+      "mse_standardized_trainfit": 0.005948441664103873,
+      "mean_distance_pixel": 5.154485736823838
+    },
+    "MLP": {
+      "pearson_r_flat": 0.9995872661515508,
+      "pearson_r_x": 0.9996916573346618,
+      "pearson_r_y": 0.9994486199652501,
+      "pearson_r_mean": 0.999570138649956,
+      "mse_pixel": 3.047915970446712,
+      "rmse_pixel": 1.7458281617750104,
+      "mse_standardized_dev": 0.0009011611233422963,
+      "mse_standardized_trainfit": 0.0009310111867283973,
+      "mean_distance_pixel": 1.5764423224475317
+    }
+  },
+  "max_abs_diff_vs_corrected_metrics": {
+    "Mean": 0.0,
+    "Linear": 4.440892098500626e-16,
+    "Ridge": 5.551115123125783e-16,
+    "MLP": 2.220446049250313e-16
+  },
+  "diff_detail": {
+    "Mean": {
+      "mse_pixel": 0.0,
+      "rmse_pixel": 0.0,
+      "mean_distance_pixel": 0.0
+    },
+    "Linear": {
+      "pearson_r_flat": 4.440892098500626e-16,
+      "pearson_r_x": 2.220446049250313e-16,
+      "pearson_r_y": 1.1102230246251565e-16,
+      "pearson_r_mean": 1.1102230246251565e-16,
+      "mse_pixel": 0.0,
+      "rmse_pixel": 0.0,
+      "mean_distance_pixel": 0.0
+    },
+    "Ridge": {
+      "pearson_r_flat": 3.3306690738754696e-16,
+      "pearson_r_x": 5.551115123125783e-16,
+      "pearson_r_y": 1.1102230246251565e-16,
+      "pearson_r_mean": 3.3306690738754696e-16,
+      "mse_pixel": 0.0,
+      "rmse_pixel": 0.0,
+      "mean_distance_pixel": 0.0
+    },
+    "MLP": {
+      "pearson_r_flat": 0.0,
+      "pearson_r_x": 2.220446049250313e-16,
+      "pearson_r_y": 2.220446049250313e-16,
+      "pearson_r_mean": 2.220446049250313e-16,
+      "mse_pixel": 0.0,
+      "rmse_pixel": 0.0,
+      "mean_distance_pixel": 0.0
+    }
+  },
+  "mean_baseline_equals_dev_mean": true,
+  "ys_equals_linear_models_label_scale": true,
+  "marker_Mean_note": "Mean_x/Mean_y constant columns",
+  "ols_saved_vs_csv_max_abs_diff": 3.126388037344441e-13,
+  "ridge_saved_vs_csv_max_abs_diff": 2.8421709430404007e-13,
+  "mlp_log": {
+    "epochs": 120,
+    "best_epoch_from_log": 100,
+    "best_val_from_log": 0.009527142159640789,
+    "metrics_best_epoch": 100,
+    "metrics_best_val": 0.009527142159640789,
+    "matches": true,
+    "val_at_120": 0.011087958700954914,
+    "train_at_100": 0.00023294924087262448
+  },
+  "mlp_scaler_uses_fit_only": true,
+  "checks": {
+    "input_zip_hash": true,
+    "projector_hash": true,
+    "meta_consistent": true,
+    "split_record_aligned": true,
+    "split_record_matches_recomputed": true,
+    "leadage_fit_test_zero": true,
+    "audit_json_consistent": true,
+    "original_leak_matches_audit": true,
+    "predictions_rows_3427": true,
+    "predictions_match_test_split": true,
+    "linear_csv_matches_saved_model": true,
+    "ridge_csv_matches_saved_model": true,
+    "recomputed_metrics_match": true,
+    "mlp_log_matches": true
+  },
+  "overall_pass": true
+}
