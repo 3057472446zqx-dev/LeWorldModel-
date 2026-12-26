@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "input_zip_sha256": "0924c394ee9f47af069bfb205e03a27b6ecd42e5b2207f1cdb1183e46feeb46c",
+  "projector_only_sha256": "72947a1fa93423fb0d30864c68caa97850b8c44312497a44a8f812fe9099a894",
+  "official_full_weights_sha256": "566f223624ea4bfb39dbfe6ae731198dd6ea73b7b8919fed6b1ecafca810f7dd",
+  "split_episode_overlap": 0,
+  "split_exact_cls_overlap": 0,
+  "split_exact_projected_overlap": 0,
+  "predictions_rows": 3427,
+  "saved_model_predictions_verified": true,
+  "projector_sample_output_verified": 32,
+  "metrics_independent_recalculation": {
+    "Mean": {
+      "mse_pixel": 3570.4325277384723,
+      "rmse_pixel": 59.75309638619971,
+      "mse_standardized": 1.0642281632137796,
+      "pearson_r_flat": null,
+      "max_abs_saved_model_vs_csv": 0.0
+    },
+    "Linear": {
+      "mse_pixel": 19.81175583845249,
+      "rmse_pixel": 4.451039860353139,
+      "mse_standardized": 0.005701435289870662,
+      "pearson_r_flat": 0.9971647903403159,
+      "max_abs_saved_model_vs_csv": 0.0
+    },
+    "Ridge": {
+      "mse_pixel": 19.812848276105743,
+      "rmse_pixel": 4.451162575789132,
+      "mse_standardized": 0.005701734220152098,
+      "pearson_r_flat": 0.997164659019154,
+      "max_abs_saved_model_vs_csv": 0.0
+    },
+    "MLP": {
+      "mse_pixel": 3.047915970446712,
+      "rmse_pixel": 1.7458281617750104,
+      "mse_standardized": 0.0009011611233422963,
+      "pearson_r_flat": 0.9995872661515508,
+      "max_abs_saved_model_vs_csv": 0.0
+    }
+  },
+  "training_best_epoch_verified": 100
+}

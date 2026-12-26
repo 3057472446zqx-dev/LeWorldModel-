@@ -1,0 +1,69 @@
+{
+  "projector_state_keys": [
+    "net.0.weight",
+    "net.0.bias",
+    "net.1.weight",
+    "net.1.bias",
+    "net.1.running_mean",
+    "net.1.running_var",
+    "net.1.num_batches_tracked",
+    "net.3.weight",
+    "net.3.bias"
+  ],
+  "projector_shapes": {
+    "net.0.weight": [
+      2048,
+      192
+    ],
+    "net.0.bias": [
+      2048
+    ],
+    "net.1.weight": [
+      2048
+    ],
+    "net.1.bias": [
+      2048
+    ],
+    "net.1.running_mean": [
+      2048
+    ],
+    "net.1.running_var": [
+      2048
+    ],
+    "net.1.num_batches_tracked": [],
+    "net.3.weight": [
+      192,
+      2048
+    ],
+    "net.3.bias": [
+      192
+    ]
+  },
+  "projector_params": 792768,
+  "projector_replay": {
+    "shape": [
+      19614,
+      192
+    ],
+    "max_abs_diff": 0.0,
+    "allclose_1e-5": true,
+    "bitwise_equal": true
+  },
+  "mlp_state_keys": [
+    "net.0.weight",
+    "net.0.bias",
+    "net.2.weight",
+    "net.2.bias",
+    "net.4.weight",
+    "net.4.bias"
+  ],
+  "mlp_replay": {
+    "max_abs_diff": 0.0,
+    "allclose_1e-4": true
+  },
+  "device_probe": {
+    "torch": "2.3.0+cu118",
+    "cuda_available": true,
+    "device": "NVIDIA GeForce RTX 4050 Laptop GPU"
+  }
+}

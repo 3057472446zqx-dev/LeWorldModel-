@@ -1,0 +1,68 @@
+{
+  "linear": {
+    "timestamp": "2026-12-23T11:33:10",
+    "seed": 42,
+    "test_frac": 0.2,
+    "split_rule": "split by trajectory unit (no frame leakage)",
+    "n_total": 19614,
+    "n_train": 15718,
+    "n_test": 3896,
+    "n_traj_total": 220,
+    "n_traj_train": 176,
+    "n_traj_test": 44,
+    "feature_dim": 192,
+    "ridge_lambda_selected": 0.1,
+    "ridge_cv_mse_pixel": {
+      "0.01": 22.935221444587558,
+      "0.1": 22.897849770546628,
+      "1.0": 23.209132846052132,
+      "10.0": 28.984553866598038,
+      "100.0": 56.89327739682788
+    },
+    "linear_probe": {
+      "pearson_r_x": 0.9968608176350742,
+      "pearson_r_y": 0.996664369859334,
+      "pearson_r_all": 0.9967893376677333,
+      "mse_pixel": 16.61596546615471,
+      "mse_norm224": 0.00033115364848044306,
+      "mse_standardized": 0.004559916104327329
+    },
+    "mean_baseline": {
+      "pearson_r_x": null,
+      "pearson_r_y": null,
+      "pearson_r_all": 0.1072034658627473,
+      "mse_pixel": 2837.3811966850712,
+      "mse_norm224": 0.05654857295689315
+    },
+    "paper_table3_lewm_linear": {
+      "mse": 0.008,
+      "mse_std": 0.018,
+      "pearson_r": 0.996
+    },
+    "feature_standardized": "train-set mean/std"
+  },
+  "mlp": {
+    "timestamp": "2026-12-23T11:49:59",
+    "seed": 42,
+    "probe": "MLP 192-256-256-2 ReLU",
+    "optimizer": "Adam lr1e-3 wd1e-4",
+    "epochs": 120,
+    "best_val_mse_std": 0.00010507230035727844,
+    "n_train": 12282,
+    "n_val": 3436,
+    "n_test": 3896,
+    "split_rule": "same trajectory split as linear probe (seed42, 176/44)",
+    "mlp_probe": {
+      "pearson_r_x": 0.9999135732650757,
+      "pearson_r_y": 0.9999356269836426,
+      "pearson_r_all": 0.9999250769615173,
+      "mse_pixel": 0.3966578543186188,
+      "mse_norm224": 7.905329766799696e-06,
+      "mse_standardized": 0.00011307257227599621
+    },
+    "paper_table3_lewm_mlp": {
+      "mse": 0.0,
+      "pearson_r": 1.0
+    }
+  }
+}

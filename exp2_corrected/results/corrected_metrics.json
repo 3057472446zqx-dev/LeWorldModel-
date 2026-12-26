@@ -1,0 +1,149 @@
+{
+  "protocol": "Official projector on cached CLS; group by original episode; remove exact cross-split duplicates",
+  "paper": {
+    "Linear": {
+      "pearson_r": 0.996,
+      "mse": 0.008,
+      "mse_sd": 0.018
+    },
+    "MLP": {
+      "pearson_r": 1.0,
+      "mse": 0.0,
+      "mse_sd": 0.0
+    }
+  },
+  "scores": {
+    "Mean": {
+      "pearson_r_x": null,
+      "pearson_r_y": null,
+      "pearson_r_mean": null,
+      "pearson_r_flat": null,
+      "mse_pixel": 3570.4325277384723,
+      "rmse_pixel": 59.75309638619971,
+      "mse_norm224": 0.0711581737830531,
+      "mse_standardized": 1.0642281632137796,
+      "mse_std_across_frames": 0.8171211900940774,
+      "mean_distance_pixel": 77.26066896515927,
+      "r2_mean": -0.028987891558979073
+    },
+    "Linear": {
+      "pearson_r_x": 0.9991328039327118,
+      "pearson_r_y": 0.9941280423505847,
+      "pearson_r_mean": 0.9966304231416483,
+      "pearson_r_flat": 0.9971647903403159,
+      "mse_pixel": 19.81175583845249,
+      "rmse_pixel": 4.451039860353139,
+      "mse_norm224": 0.0003948452614487503,
+      "mse_standardized": 0.005701435289870662,
+      "mse_std_across_frames": 0.009052521065982483,
+      "mean_distance_pixel": 5.154292790845204,
+      "r2_mean": 0.9932262664245177
+    },
+    "Ridge": {
+      "pearson_r_x": 0.999132916563027,
+      "pearson_r_y": 0.9941276621727825,
+      "pearson_r_mean": 0.9966302893679048,
+      "pearson_r_flat": 0.997164659019154,
+      "mse_pixel": 19.812848276105743,
+      "rmse_pixel": 4.451162575789132,
+      "mse_norm224": 0.00039486703356396977,
+      "mse_standardized": 0.005701734220152098,
+      "mse_std_across_frames": 0.009051513190053033,
+      "mean_distance_pixel": 5.154485736823838,
+      "r2_mean": 0.9932258122384823
+    },
+    "MLP": {
+      "pearson_r_x": 0.9996916573346616,
+      "pearson_r_y": 0.9994486199652499,
+      "pearson_r_mean": 0.9995701386499558,
+      "pearson_r_flat": 0.9995872661515508,
+      "mse_pixel": 3.047915970446712,
+      "rmse_pixel": 1.7458281617750104,
+      "mse_norm224": 6.074449877325238e-05,
+      "mse_standardized": 0.0009011611233422963,
+      "mse_std_across_frames": 0.00484754693498832,
+      "mean_distance_pixel": 1.5764423224475317,
+      "r2_mean": 0.9990833701567968
+    }
+  },
+  "ridge": {
+    "selected_alpha": 0.01,
+    "cv_mse_pixel": {
+      "0.01": 27.866016021634476,
+      "0.1": 27.91357388925716,
+      "1.0": 28.508686200914287,
+      "10.0": 34.97311508996673,
+      "100.0": 71.72763131207694
+    },
+    "folds": [
+      {
+        "fold": 1,
+        "fit_episodes": 64,
+        "val_episodes": 16,
+        "val_frames": 2993,
+        "duplicate_frames_excluded": 52
+      },
+      {
+        "fold": 2,
+        "fit_episodes": 64,
+        "val_episodes": 16,
+        "val_frames": 3227,
+        "duplicate_frames_excluded": 79
+      },
+      {
+        "fold": 3,
+        "fit_episodes": 64,
+        "val_episodes": 16,
+        "val_frames": 3373,
+        "duplicate_frames_excluded": 119
+      },
+      {
+        "fold": 4,
+        "fit_episodes": 64,
+        "val_episodes": 16,
+        "val_frames": 2609,
+        "duplicate_frames_excluded": 0
+      },
+      {
+        "fold": 5,
+        "fit_episodes": 64,
+        "val_episodes": 16,
+        "val_frames": 3264,
+        "duplicate_frames_excluded": 85
+      }
+    ]
+  },
+  "mlp": {
+    "epochs": 120,
+    "best_epoch": 100,
+    "best_val_mse_std": 0.009527142159640789,
+    "batch_size": 256,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "optimizer": "Adam",
+    "hidden_layers": [
+      256,
+      256
+    ],
+    "seed": 42
+  },
+  "test_count": 3427,
+  "fit_count": 11833,
+  "val_count": 3968,
+  "linear_train_count": 15801,
+  "label_metric_scale": "shared standard deviation of development labels, excluding test; paper normalization unspecified",
+  "projector": {
+    "official_full_checkpoint_sha256": "566f223624ea4bfb39dbfe6ae731198dd6ea73b7b8919fed6b1ecafca810f7dd",
+    "architecture": "192-2048-BatchNorm-GELU-192",
+    "parameters": 792768,
+    "weights_source": "Official published weights"
+  },
+  "runtime": {
+    "python": "3.12.14",
+    "torch": "2.5.1+cpu",
+    "numpy": "2.5.5",
+    "device": "CPU",
+    "threads": 4,
+    "elapsed_seconds": 68.48399999999674
+  }
+}

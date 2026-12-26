@@ -1,0 +1,6 @@
+# Exact direct dependency versions used by the local re-run during the audit
+# (Windows venv, Python 3.10.9, CPU execution)
+numpy==1.26.4
+torch==2.3.0
+matplotlib==3.10.9
+transformers==4.41.0   # optional; cache sample verification only

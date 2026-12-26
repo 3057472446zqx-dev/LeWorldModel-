@@ -1,0 +1,24 @@
+{
+  "missing": [],
+  "unexpected": [],
+  "source": "第一轮_官方仓库默认参数_完整原始证据",
+  "episode_idx": 644,
+  "traj_id": 20,
+  "policy": "lewm",
+  "task_id": 0,
+  "n_frames": 15,
+  "frames_checked": [
+    0,
+    7,
+    14
+  ],
+  "label_alignment_exact": true,
+  "cosines": [
+    0.9999998211860657,
+    1.0,
+    1.0
+  ],
+  "min_cosine": 0.9999998211860657,
+  "max_abs_diff": 7.2479248046875e-05,
+  "rmse": 2.4634107830934227e-05
+}

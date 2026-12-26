@@ -1,0 +1,62 @@
+{
+  "weights_sha256": "566f223624ea4bfb39dbfe6ae731198dd6ea73b7b8919fed6b1ecafca810f7dd",
+  "weights_bytes": 72290849,
+  "n_state_keys": 303,
+  "top_level_prefix_counts": {
+    "encoder": 198,
+    "predictor": 81,
+    "action_encoder": 6,
+    "projector": 9,
+    "pred_proj": 9
+  },
+  "projector_keys_match": true,
+  "projector_bitexact_equal": true,
+  "projector_keys": [
+    "net.0.bias",
+    "net.0.weight",
+    "net.1.bias",
+    "net.1.num_batches_tracked",
+    "net.1.running_mean",
+    "net.1.running_var",
+    "net.1.weight",
+    "net.3.bias",
+    "net.3.weight"
+  ],
+  "projector_state_floats_incl_bn_buffers": 796864,
+  "projector_parameters": 792768,
+  "projector_shapes": {
+    "net.0.weight": [
+      2048,
+      192
+    ],
+    "net.0.bias": [
+      2048
+    ],
+    "net.1.weight": [
+      2048
+    ],
+    "net.1.bias": [
+      2048
+    ],
+    "net.3.weight": [
+      192,
+      2048
+    ],
+    "net.3.bias": [
+      192
+    ]
+  },
+  "bn_running": {
+    "net.1.running_mean": [
+      2048,
+      -0.0355692096054554,
+      0.4344315528869629
+    ],
+    "net.1.running_var": [
+      2048,
+      0.017211299389600754,
+      0.003170497016981244
+    ]
+  },
+  "encoder_params": 5501376
+}
